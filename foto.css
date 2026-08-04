@@ -1,0 +1,126 @@
+/* ==========================
+   CAMBIAR FOTO
+========================== */
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:
+        radial-gradient(circle at top left,#DFF7E2 0%,transparent 35%),
+        radial-gradient(circle at bottom right,#EAFBEA 0%,transparent 35%),
+        #F5FFF6;
+}
+
+.contenedor-foto{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.tarjeta-foto{
+    width:100%;
+    max-width:500px;
+    background:#fff;
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.tarjeta-foto h1{
+    color:#2E7D32;
+    margin-bottom:30px;
+    font-size:34px;
+}
+
+.label-file{
+    display:inline-block;
+    background:#43A047;
+    color:#fff;
+    padding:14px 24px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.label-file:hover{
+    background:#2E7D32;
+    transform:translateY(-2px);
+}
+
+.tarjeta-foto input[type="file"]{
+    display:none;
+}
+
+#nombreArchivo{
+    display:block;
+    margin:20px 0;
+    color:#666;
+}
+
+.tarjeta-foto button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#43A047;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.tarjeta-foto button:hover{
+    background:#2E7D32;
+}
+.descripcion{
+    color:#777;
+    margin-bottom:25px;
+    line-height:1.6;
+}
+.btn-volver{
+    display:block;
+    margin-top:15px;
+    text-decoration:none;
+    color:#2E7D32;
+    font-weight:600;
+}
+
+.btn-volver:hover{
+    text-decoration:underline;
+}
+.btn-volver{
+    display:block;
+    width:fit-content;
+    margin:20px auto 0;
+    color:#4CAF50;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-volver:hover{
+    color:#2e7d32;
+    transform:translateX(-5px);
+}
+.volver-arriba{
+    display:block;
+    width:fit-content;
+    margin-bottom:20px;
+
+    color:#4CAF50 !important;
+    font-size:18px;
+    font-weight:bold;
+    text-decoration:none;
+
+    position:relative;
+    z-index:1000;
+}
+
+.volver-arriba:hover{
+    color:#2e7d32 !important;
+}

@@ -1,0 +1,393 @@
+/*==================================================
+            EDITAR PERFIL - YumiAI
+==================================================*/
+
+.contenedor-editar{
+
+    width:min(700px,92%);
+
+    margin:50px auto;
+
+}
+
+.tarjeta-editar{
+
+    background:#fff;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+
+    animation:aparecer .35s ease;
+
+    position:relative;
+
+}
+
+.tarjeta-editar::before{
+
+    content:"";
+
+    display:block;
+
+    width:100%;
+
+    height:140px;
+
+    background:linear-gradient(135deg,#43A047,#2E7D32);
+
+}
+/*==================================================
+                ENCABEZADO
+==================================================*/
+
+.tarjeta-editar form{
+
+    padding:0 45px 45px;
+
+}
+
+.tarjeta-editar form::before{
+
+    content:"✏️ Editar perfil";
+
+    display:block;
+
+    margin-top:-75px;
+
+    margin-bottom:35px;
+
+    text-align:center;
+
+    color:#fff;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/*==================================================
+                    LABELS
+==================================================*/
+
+.tarjeta-editar label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    margin-top:20px;
+
+    color:#374151;
+
+    font-weight:600;
+
+    font-size:.98rem;
+
+}
+
+/*==================================================
+                INPUTS
+==================================================*/
+
+.tarjeta-editar input,
+
+.tarjeta-editar select{
+
+    width:100%;
+
+    padding:16px 18px;
+
+    border:2px solid #E5E7EB;
+
+    border-radius:16px;
+
+    font-size:1rem;
+
+    background:#fff;
+
+    transition:.25s;
+
+    outline:none;
+
+}
+
+.tarjeta-editar input:focus,
+
+.tarjeta-editar select:focus{
+
+    border-color:#43A047;
+
+    box-shadow:0 0 0 4px rgba(67,160,71,.12);
+
+}
+/*==================================================
+                    BOTONES
+==================================================*/
+
+.tarjeta-editar button{
+
+    width:100%;
+
+    margin-top:35px;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:17px;
+
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#43A047,#2E7D32);
+
+    color:#fff;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    transition:.25s;
+
+    box-shadow:0 12px 28px rgba(67,160,71,.25);
+
+}
+
+.tarjeta-editar button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 18px 35px rgba(67,160,71,.35);
+
+}
+
+.tarjeta-editar button:active{
+
+    transform:scale(.98);
+
+}
+
+/*==================================================
+                PLACEHOLDERS
+==================================================*/
+
+.tarjeta-editar input::placeholder{
+
+    color:#9CA3AF;
+
+}
+
+/*==================================================
+                SELECT
+==================================================*/
+
+.tarjeta-editar select{
+
+    appearance:none;
+
+    cursor:pointer;
+
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='%232E7D32' viewBox='0 0 16 16'%3E%3Cpath d='M1.5 5.5L8 12l6.5-6.5' stroke='%232E7D32' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+
+    background-repeat:no-repeat;
+
+    background-position:right 18px center;
+
+    background-size:18px;
+
+    padding-right:50px;
+
+}
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media (max-width:768px){
+
+    .contenedor-editar{
+
+        width:95%;
+
+        margin:35px auto;
+
+    }
+
+    .tarjeta-editar{
+
+        border-radius:24px;
+
+    }
+
+    .tarjeta-editar::before{
+
+        height:120px;
+
+    }
+
+    .tarjeta-editar form{
+
+        padding:0 28px 35px;
+
+    }
+
+    .tarjeta-editar form::before{
+
+        font-size:1.7rem;
+
+        margin-top:-60px;
+
+        margin-bottom:28px;
+
+    }
+
+    .tarjeta-editar input,
+    .tarjeta-editar select{
+
+        padding:15px;
+
+        font-size:.95rem;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .tarjeta-editar{
+
+        border-radius:20px;
+
+    }
+
+    .tarjeta-editar::before{
+
+        height:100px;
+
+    }
+
+    .tarjeta-editar form{
+
+        padding:0 20px 28px;
+
+    }
+
+    .tarjeta-editar form::before{
+
+        font-size:1.45rem;
+
+        margin-top:-50px;
+
+    }
+
+    .tarjeta-editar label{
+
+        font-size:.92rem;
+
+    }
+
+    .tarjeta-editar input,
+    .tarjeta-editar select{
+
+        padding:14px;
+
+    }
+
+    .tarjeta-editar button{
+
+        padding:15px;
+
+        font-size:.95rem;
+
+    }
+
+}
+/*==================================================
+                ANIMACIONES
+==================================================*/
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==================================================
+                SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#F3F4F6;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#43A047;
+
+    border-radius:999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#2E7D32;
+
+}
+
+/*==================================================
+                SELECCIÓN
+==================================================*/
+
+::selection{
+
+    background:#43A047;
+
+    color:#fff;
+
+}
+
+/*==================================================
+                TRANSICIONES
+==================================================*/
+
+*{
+
+    box-sizing:border-box;
+
+}
+
+input,
+select,
+button{
+
+    font-family:inherit;
+
+}

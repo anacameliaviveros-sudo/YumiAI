@@ -1,0 +1,506 @@
+/*==================================================
+            VER RECETA - YumiAI
+==================================================*/
+
+.contenedor{
+
+    width:min(900px,92%);
+
+    margin:40px auto;
+
+}
+
+.ver-receta{
+
+    background:#fff;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+
+    position:relative;
+
+    animation:aparecer .35s ease;
+
+}
+
+.ver-receta::before{
+
+    content:"";
+
+    display:block;
+
+    width:100%;
+
+    height:130px;
+
+    background:linear-gradient(135deg,#43A047,#2E7D32);
+
+}
+/*==================================================
+                BOTÓN VOLVER
+==================================================*/
+
+.volver{
+
+    position:absolute;
+
+    top:22px;
+
+    left:22px;
+
+    background:#fff;
+
+    color:#2E7D32;
+
+    text-decoration:none;
+
+    padding:12px 22px;
+
+    border-radius:14px;
+
+    font-weight:700;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    transition:.25s;
+
+    z-index:10;
+
+}
+
+.volver:hover{
+
+    background:#F4FFF5;
+
+    transform:translateY(-3px);
+
+}
+
+/*==================================================
+                TÍTULO
+==================================================*/
+
+.ver-receta h1{
+
+    margin:-65px 30px 10px;
+
+    text-align:center;
+
+    color:#fff;
+
+    font-size:2.2rem;
+
+    font-weight:700;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/*==================================================
+                FECHA
+==================================================*/
+
+.fecha{
+
+    display:table;
+
+    margin:25px auto 30px;
+
+    padding:10px 18px;
+
+    border-radius:999px;
+
+    background:#ECFDF5;
+
+    color:#166534;
+
+    border:1px solid #BBF7D0;
+
+    font-weight:600;
+
+    font-size:.95rem;
+
+}
+/*==================================================
+                CONTENIDO
+==================================================*/
+
+.contenido-receta{
+
+    width:88%;
+
+    margin:0 auto 40px;
+
+    background:#FFFFFF;
+
+    border:1px solid #E5E7EB;
+
+    border-radius:24px;
+
+    padding:35px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.06);
+
+    color:#374151;
+
+    font-size:1.05rem;
+
+    line-height:1.9;
+
+    white-space:pre-wrap;
+
+    word-break:break-word;
+
+}
+
+/*==================================================
+                DETALLE SUPERIOR
+==================================================*/
+
+.contenido-receta::before{
+
+    content:"📖 Receta";
+
+    display:block;
+
+    width:max-content;
+
+    background:#F0FDF4;
+
+    color:#2E7D32;
+
+    border:1px solid #BBF7D0;
+
+    border-radius:999px;
+
+    padding:8px 18px;
+
+    font-size:.9rem;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+/*==================================================
+                EFECTO
+==================================================*/
+
+.contenido-receta:hover{
+
+    transform:translateY(-3px);
+
+    border-color:#43A047;
+
+    box-shadow:0 18px 40px rgba(67,160,71,.10);
+
+}
+
+/*==================================================
+                TEXTO
+==================================================*/
+
+.contenido-receta p{
+
+    margin-bottom:18px;
+
+}
+
+.contenido-receta strong,
+.contenido-receta b{
+
+    color:#2E7D32;
+
+}
+
+.contenido-receta h2,
+.contenido-receta h3{
+
+    color:#2E7D32;
+
+    margin:25px 0 12px;
+
+}
+/*==================================================
+                LISTAS
+==================================================*/
+
+.contenido-receta ul,
+.contenido-receta ol{
+
+    margin:18px 0;
+
+    padding-left:28px;
+
+}
+
+.contenido-receta li{
+
+    margin-bottom:12px;
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+                LÍNEAS
+==================================================*/
+
+.contenido-receta hr{
+
+    border:none;
+
+    height:1px;
+
+    background:#E5E7EB;
+
+    margin:25px 0;
+
+}
+
+/*==================================================
+                CÓDIGO Y CITAS
+==================================================*/
+
+.contenido-receta code{
+
+    background:#F3F4F6;
+
+    padding:3px 7px;
+
+    border-radius:8px;
+
+    color:#2E7D32;
+
+}
+
+.contenido-receta blockquote{
+
+    margin:20px 0;
+
+    padding:18px 22px;
+
+    border-left:5px solid #43A047;
+
+    background:#F8FAFC;
+
+    border-radius:12px;
+
+    color:#4B5563;
+
+}
+
+/*==================================================
+                ANIMACIÓN
+==================================================*/
+
+.contenido-receta{
+
+    transition:
+    transform .25s,
+    box-shadow .25s,
+    border-color .25s;
+
+}
+/*==================================================
+                LISTAS
+==================================================*/
+
+.contenido-receta ul,
+.contenido-receta ol{
+
+    margin:18px 0;
+
+    padding-left:28px;
+
+}
+
+.contenido-receta li{
+
+    margin-bottom:12px;
+
+    line-height:1.8;
+
+}
+
+/*==================================================
+                LÍNEAS
+==================================================*/
+
+.contenido-receta hr{
+
+    border:none;
+
+    height:1px;
+
+    background:#E5E7EB;
+
+    margin:25px 0;
+
+}
+
+/*==================================================
+                CÓDIGO Y CITAS
+==================================================*/
+
+.contenido-receta code{
+
+    background:#F3F4F6;
+
+    padding:3px 7px;
+
+    border-radius:8px;
+
+    color:#2E7D32;
+
+}
+
+.contenido-receta blockquote{
+
+    margin:20px 0;
+
+    padding:18px 22px;
+
+    border-left:5px solid #43A047;
+
+    background:#F8FAFC;
+
+    border-radius:12px;
+
+    color:#4B5563;
+
+}
+
+/*==================================================
+                ANIMACIÓN
+==================================================*/
+
+.contenido-receta{
+
+    transition:
+    transform .25s,
+    box-shadow .25s,
+    border-color .25s;
+
+}
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media (max-width:768px){
+
+    .contenedor{
+
+        width:95%;
+
+        margin:30px auto;
+
+    }
+
+    .ver-receta{
+
+        border-radius:22px;
+
+    }
+
+    .ver-receta::before{
+
+        height:110px;
+
+    }
+
+    .volver{
+
+        top:16px;
+
+        left:16px;
+
+        padding:10px 16px;
+
+        font-size:.9rem;
+
+    }
+
+    .ver-receta h1{
+
+        margin:-55px 20px 12px;
+
+        font-size:1.8rem;
+
+    }
+
+    .fecha{
+
+        margin:18px auto 25px;
+
+        font-size:.9rem;
+
+    }
+
+    .contenido-receta{
+
+        width:92%;
+
+        padding:25px;
+
+        font-size:1rem;
+
+        line-height:1.8;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .ver-receta::before{
+
+        height:95px;
+
+    }
+
+    .volver{
+
+        padding:9px 14px;
+
+        font-size:.8rem;
+
+    }
+
+    .ver-receta h1{
+
+        margin:-45px 15px 10px;
+
+        font-size:1.45rem;
+
+    }
+
+    .fecha{
+
+        font-size:.8rem;
+
+        padding:8px 14px;
+
+    }
+
+    .contenido-receta{
+
+        width:94%;
+
+        padding:20px;
+
+        border-radius:18px;
+
+        font-size:.95rem;
+
+        line-height:1.7;
+
+    }
+
+}

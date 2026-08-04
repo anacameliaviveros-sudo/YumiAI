@@ -1,0 +1,351 @@
+/*==================================================
+            ELIMINAR RECETA - YumiAI
+==================================================*/
+
+.confirmacion{
+
+    width:min(520px,92%);
+
+    margin:80px auto;
+
+    background:#fff;
+
+    border-radius:28px;
+
+    padding:45px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+
+    animation:aparecer .35s ease;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.confirmacion::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:10px;
+
+    background:linear-gradient(135deg,#E53935,#C62828);
+
+}
+/*==================================================
+                TÍTULO
+==================================================*/
+
+.confirmacion h1{
+
+    font-size:2rem;
+
+    color:#C62828;
+
+    margin-bottom:18px;
+
+    font-weight:700;
+
+}
+
+/*==================================================
+                MENSAJES
+==================================================*/
+
+.confirmacion p{
+
+    color:#4B5563;
+
+    font-size:1.05rem;
+
+    line-height:1.8;
+
+    margin-bottom:18px;
+
+}
+
+.confirmacion strong{
+
+    display:block;
+
+    margin-top:12px;
+
+    font-size:1.2rem;
+
+    color:#2E7D32;
+
+    font-weight:700;
+
+    background:#F0FDF4;
+
+    border:1px solid #BBF7D0;
+
+    border-radius:14px;
+
+    padding:14px;
+
+}
+
+/*==================================================
+                AVISO
+==================================================*/
+
+.confirmacion p:last-of-type{
+
+    color:#DC2626;
+
+    font-weight:600;
+
+    background:#FEF2F2;
+
+    border:1px solid #FECACA;
+
+    border-radius:14px;
+
+    padding:14px;
+
+}
+/*==================================================
+                FORMULARIO
+==================================================*/
+
+.confirmacion form{
+
+    margin-top:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+/*==================================================
+            BOTÓN ELIMINAR
+==================================================*/
+
+.btn-eliminar{
+
+    width:100%;
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:16px;
+
+    border-radius:16px;
+
+    background:linear-gradient(135deg,#E53935,#C62828);
+
+    color:#fff;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    transition:.25s;
+
+    box-shadow:0 12px 28px rgba(198,40,40,.25);
+
+}
+
+.btn-eliminar:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 18px 35px rgba(198,40,40,.35);
+
+}
+
+/*==================================================
+            BOTÓN CANCELAR
+==================================================*/
+
+.btn-cancelar{
+
+    display:block;
+
+    width:100%;
+
+    padding:16px;
+
+    border-radius:16px;
+
+    background:#F3F4F6;
+
+    color:#374151;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    transition:.25s;
+
+}
+
+.btn-cancelar:hover{
+
+    background:#E5E7EB;
+
+    transform:translateY(-3px);
+
+}
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media (max-width:768px){
+
+    .confirmacion{
+
+        width:94%;
+
+        padding:35px 25px;
+
+        margin:50px auto;
+
+        border-radius:22px;
+
+    }
+
+    .confirmacion h1{
+
+        font-size:1.7rem;
+
+    }
+
+    .confirmacion p{
+
+        font-size:1rem;
+
+    }
+
+    .confirmacion strong{
+
+        font-size:1.05rem;
+
+        padding:12px;
+
+    }
+
+    .btn-eliminar,
+    .btn-cancelar{
+
+        padding:15px;
+
+        font-size:.95rem;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .confirmacion{
+
+        padding:28px 18px;
+
+        border-radius:18px;
+
+    }
+
+    .confirmacion h1{
+
+        font-size:1.5rem;
+
+    }
+
+    .confirmacion p{
+
+        font-size:.95rem;
+
+    }
+
+}
+/*==================================================
+                ANIMACIÓN
+==================================================*/
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px) scale(.98);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0) scale(1);
+
+    }
+
+}
+
+/*==================================================
+                SELECCIÓN
+==================================================*/
+
+::selection{
+
+    background:#E53935;
+
+    color:#fff;
+
+}
+
+/*==================================================
+            DETALLES VISUALES
+==================================================*/
+
+.confirmacion{
+
+    border:1px solid #ECECEC;
+
+}
+
+.confirmacion h1{
+
+    letter-spacing:.3px;
+
+}
+
+.confirmacion strong{
+
+    box-shadow:0 8px 18px rgba(67,160,71,.10);
+
+}
+
+.btn-eliminar,
+.btn-cancelar{
+
+    transition:
+        transform .25s,
+        box-shadow .25s,
+        background .25s;
+
+}
+
+.btn-eliminar:active,
+.btn-cancelar:active{
+
+    transform:scale(.98);
+
+}
