@@ -8,5 +8,6 @@
 </head>
 <body>
     <h2>Prueba</h2>
+    <img src="https://en.wikipedia.org/wiki/Pusheen" alt="">
 </body>
 </html>
